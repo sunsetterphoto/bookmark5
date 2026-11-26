@@ -1,0 +1,679 @@
+{
+  "appName": {
+    "message": "Bookmark5"
+  },
+  "appDescription": {
+    "message": "Deine Lesezeichen als Dateimanager auf der Neuer-Tab-Seite."
+  },
+  "searchPlaceholder": {
+    "message": "Lesezeichen suchen"
+  },
+  "viewFrequent": {
+    "message": "Häufig"
+  },
+  "viewRecent": {
+    "message": "Zuletzt"
+  },
+  "viewAll": {
+    "message": "Alle"
+  },
+  "viewInbox": {
+    "message": "Eingang"
+  },
+  "categories": {
+    "message": "Kategorien"
+  },
+  "colTitle": {
+    "message": "Titel"
+  },
+  "colDomain": {
+    "message": "Domain"
+  },
+  "colCategory": {
+    "message": "Kategorie"
+  },
+  "colAdded": {
+    "message": "Hinzugefügt"
+  },
+  "colClicks": {
+    "message": "Klicks"
+  },
+  "colLastVisit": {
+    "message": "Zuletzt geöffnet"
+  },
+  "colPath": {
+    "message": "Pfad"
+  },
+  "actionOpen": {
+    "message": "Öffnen"
+  },
+  "actionNewTab": {
+    "message": "Neuer Tab"
+  },
+  "actionMoveTo": {
+    "message": "Verschieben nach…"
+  },
+  "actionMove": {
+    "message": "Verschieben"
+  },
+  "actionDelete": {
+    "message": "Löschen"
+  },
+  "actionCancel": {
+    "message": "Abbrechen"
+  },
+  "countBookmarks": {
+    "message": "$count$ Lesezeichen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "countSelected": {
+    "message": "$count$ ausgewählt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Lesezeichen löschen?"
+  },
+  "deleteBody": {
+    "message": "$count$ Lesezeichen werden gelöscht. Das lässt sich nicht rückgängig machen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "$count$ Lesezeichen verschieben",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTarget": {
+    "message": "Zielordner"
+  },
+  "emptyList": {
+    "message": "Hier sind keine Lesezeichen."
+  },
+  "emptySearch": {
+    "message": "Keine Lesezeichen passen zur Suche."
+  },
+  "noSelection": {
+    "message": "Wähle ein Lesezeichen, um Details zu sehen."
+  },
+  "detailAdded": {
+    "message": "Hinzugefügt"
+  },
+  "detailClicks": {
+    "message": "Geöffnet"
+  },
+  "detailClicksValue": {
+    "message": "$count$×",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailLastVisit": {
+    "message": "Zuletzt geöffnet"
+  },
+  "never": {
+    "message": "nie"
+  },
+  "loading": {
+    "message": "Lädt…"
+  },
+  "loadError": {
+    "message": "Lesezeichen konnten nicht geladen werden."
+  },
+  "resizeHandle": {
+    "message": "Ziehen, um die Breite zu ändern"
+  },
+  "clearSearch": {
+    "message": "Suche leeren"
+  },
+  "actionChangeCategory": {
+    "message": "Kategorie ändern…"
+  },
+  "wizardOpen": {
+    "message": "Umbau-Assistent"
+  },
+  "wizardClose": {
+    "message": "Schließen"
+  },
+  "wizardBack": {
+    "message": "Zurück"
+  },
+  "wizardNext": {
+    "message": "Weiter"
+  },
+  "wizardStepBackup": {
+    "message": "Sicherung"
+  },
+  "wizardStepMapping": {
+    "message": "Zuordnung"
+  },
+  "wizardStepDuplicates": {
+    "message": "Dubletten"
+  },
+  "wizardStepApply": {
+    "message": "Anwenden"
+  },
+  "wizardStepRestore": {
+    "message": "Wiederherstellen"
+  },
+  "backupIntro": {
+    "message": "Bevor sich etwas ändert, eine vollständige Sicherung der Lesezeichen herunterladen: eine HTML-Datei für Braves eigenen Import und eine JSON-Datei."
+  },
+  "backupButton": {
+    "message": "Sicherung herunterladen"
+  },
+  "backupBusy": {
+    "message": "Wird heruntergeladen…"
+  },
+  "backupDone": {
+    "message": "Sicherung im Download-Ordner und in Bookmark5 gespeichert."
+  },
+  "backupError": {
+    "message": "Sicherung fehlgeschlagen: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "importIntro": {
+    "message": "Eine Zuordnungsdatei (seed-assignment.json) importieren, die jeder URL eine Kategorie zuweist."
+  },
+  "importButton": {
+    "message": "Zuordnungsdatei wählen…"
+  },
+  "importLoaded": {
+    "message": "$count$ Zuordnungen in $cats$ Kategorien geladen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "cats": {
+        "content": "$2"
+      }
+    }
+  },
+  "importErr_json": {
+    "message": "Die Datei ist kein gültiges JSON."
+  },
+  "importErr_version": {
+    "message": "Keine Zuordnungsdatei: \"version\" muss 1 sein."
+  },
+  "importErr_categories": {
+    "message": "Keine Zuordnungsdatei: \"categories\" fehlt oder ist fehlerhaft."
+  },
+  "importErr_items": {
+    "message": "Keine Zuordnungsdatei: \"items\" fehlt oder ist fehlerhaft."
+  },
+  "importErr_keepInBar": {
+    "message": "Keine Zuordnungsdatei: \"keepInBar\" muss eine Liste von URLs sein."
+  },
+  "importErrEntry": {
+    "message": "Fehlerhafter Eintrag: $entry$",
+    "placeholders": {
+      "entry": {
+        "content": "$1"
+      }
+    }
+  },
+  "mappingThreshold": {
+    "message": "Konfidenz bis $value$ zeigen",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "mappingFilter": {
+    "message": "Zeilen filtern"
+  },
+  "mappingRows": {
+    "message": "$shown$ von $total$ Lesezeichen",
+    "placeholders": {
+      "shown": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "mappingSelectAll": {
+    "message": "Alle gezeigten auswählen"
+  },
+  "mappingBulkApply": {
+    "message": "Für Auswahl setzen"
+  },
+  "colOldPath": {
+    "message": "Alter Ordner"
+  },
+  "colNewCategory": {
+    "message": "Neue Kategorie"
+  },
+  "colConfidence": {
+    "message": "Konfidenz"
+  },
+  "targetBar": {
+    "message": "Lesezeichenleiste (bleibt)"
+  },
+  "catAdd": {
+    "message": "Hinzufügen"
+  },
+  "catNewPlaceholder": {
+    "message": "Neue Kategorie"
+  },
+  "catNewChildPlaceholder": {
+    "message": "Neue Unterkategorie"
+  },
+  "catDelete": {
+    "message": "Kategorie löschen (Lesezeichen gehen in die Oberkategorie bzw. in den Eingang)"
+  },
+  "catInvalid": {
+    "message": "Namen müssen eindeutig sein und dürfen kein „/“ enthalten."
+  },
+  "dupesIntro": {
+    "message": "Diese Lesezeichen haben dieselbe URL. Angehakte Kopien werden beim Anwenden gelöscht; die Kopie in der Zielkategorie bleibt, das älteste Hinzugefügt-Datum wird gemerkt."
+  },
+  "dupesNone": {
+    "message": "Keine Dubletten gefunden."
+  },
+  "dupesKeep": {
+    "message": "bleibt"
+  },
+  "dupesCount": {
+    "message": "$count$ Kopien werden gelöscht.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryIntro": {
+    "message": "Diese Änderungen werden an den Lesezeichen vorgenommen. Verschobene Lesezeichen behalten ihr Datum und bleiben synchron."
+  },
+  "summaryFolders": {
+    "message": "Ordner anlegen: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMoves": {
+    "message": "Lesezeichen verschieben: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryRemovals": {
+    "message": "Dubletten löschen: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryFolderRemovals": {
+    "message": "Leere Ordner entfernen: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryLoading": {
+    "message": "Wird berechnet…"
+  },
+  "applyButton": {
+    "message": "Änderungen anwenden"
+  },
+  "applyRunning": {
+    "message": "Wird angewendet… $done$ von $total$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "applyLocked": {
+    "message": "Ein anderes Gerät ($device$) baut seit $time$ um. Bitte später erneut versuchen; die Sperre verfällt nach 30 Minuten.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "applyError": {
+    "message": "Der Umbau wurde abgebrochen: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "applyDone": {
+    "message": "Fertig: $applied$ Änderungen angewendet, $skipped$ übersprungen.",
+    "placeholders": {
+      "applied": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "applySkipped": {
+    "message": "Übersprungen"
+  },
+  "gotoRestore": {
+    "message": "Sicherung wiederherstellen…"
+  },
+  "opCreateFolder": {
+    "message": "Ordner „$name$“ anlegen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "opMove": {
+    "message": "„$name$“ verschieben",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "opRemove": {
+    "message": "Dublette „$name$“ löschen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "opRemoveFolder": {
+    "message": "Ordner „$name$“ entfernen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "skip_missing": {
+    "message": "existiert nicht mehr"
+  },
+  "skip_atTarget": {
+    "message": "liegt schon am Ziel"
+  },
+  "skip_noTarget": {
+    "message": "Zielordner fehlt"
+  },
+  "skip_exists": {
+    "message": "Ordner war schon vorhanden und wurde übernommen"
+  },
+  "skip_notEmpty": {
+    "message": "Ordner ist nicht leer"
+  },
+  "skip_lastCopy": {
+    "message": "letzte Kopie dieser URL, behalten"
+  },
+  "skip_notBookmark": {
+    "message": "kein Lesezeichen"
+  },
+  "skip_notFolder": {
+    "message": "kein Ordner"
+  },
+  "skip_root": {
+    "message": "Wurzelordner"
+  },
+  "restoreIntro": {
+    "message": "Hauptweg: In Brave Einstellungen → Lesezeichen und Einstellungen importieren öffnen, „HTML-Datei mit Lesezeichen“ wählen und die Datei bookmark5-backup-<Datum>.html auswählen. Dabei bleiben die ursprünglichen Hinzugefügt-Daten erhalten."
+  },
+  "restoreAlt": {
+    "message": "Alternativ kann Bookmark5 eine JSON-Sicherung in einen neuen Ordner „Bookmark5-Wiederherstellung <Datum>“ unter Weitere Lesezeichen kopieren. Dabei wird nichts gelöscht, aber die Kopien erhalten das heutige Hinzugefügt-Datum (Bookmark5 zeigt weiter die ursprünglichen Daten)."
+  },
+  "restoreChoose": {
+    "message": "JSON-Sicherung wählen…"
+  },
+  "restoreButton": {
+    "message": "In neuen Ordner wiederherstellen"
+  },
+  "restoreBusy": {
+    "message": "Wird wiederhergestellt…"
+  },
+  "restoreDone": {
+    "message": "$count$ Einträge wiederhergestellt.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "restoreError": {
+    "message": "Wiederherstellung fehlgeschlagen: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "dupesNotReviewed": {
+    "message": "Die Dubletten wurden für die aktuelle Zuordnung nicht in Schritt 3 geprüft, daher wird keine gelöscht."
+  },
+  "suggestButton": {
+    "message": "Automatisch vorschlagen"
+  },
+  "suggestIntro": {
+    "message": "Oder Bookmark5 schlägt eine Zuordnung aus deinen jetzigen Lesezeichen vor (bleibt auf diesem Gerät; Unklares kommt in den Eingang)."
+  },
+  "suggestRunning": {
+    "message": "Lesezeichen werden analysiert: $done$ von $total$ …",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "suggestError": {
+    "message": "Automatischer Vorschlag fehlgeschlagen: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "suggestMoveTo": {
+    "message": "Nach $category$ verschieben",
+    "placeholders": {
+      "category": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsTitle": {
+    "message": "Einstellungen"
+  },
+  "settingsDeviceLabel": {
+    "message": "Gerätename"
+  },
+  "settingsDeviceLabelPlaceholder": {
+    "message": "z. B. Desktop Büro"
+  },
+  "settingsDeviceLabelHint": {
+    "message": "Wird auf deinen anderen Geräten angezeigt, während dieses den Umbau-Assistenten ausführt."
+  },
+  "settingsThreshold": {
+    "message": "Schwelle für Auto-Sortierung: $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsThresholdHint": {
+    "message": "Neue Lesezeichen mit mindestens dieser Sicherheit werden automatisch einsortiert, alle anderen kommen mit drei Vorschlägen in den Eingang. Gilt für alle deine Geräte."
+  },
+  "settingsDescriptions": {
+    "message": "Kategorie-Beschreibungen"
+  },
+  "settingsNoCategories": {
+    "message": "Noch keine Kategorien. Bitte zuerst den Umbau-Assistenten ausführen."
+  },
+  "settingsSaveDescriptions": {
+    "message": "Beschreibungen speichern"
+  },
+  "settingsModel": {
+    "message": "Sprachmodell"
+  },
+  "settingsModelReady": {
+    "message": "Geladen und aktiv auf diesem Gerät."
+  },
+  "settingsModelUnknown": {
+    "message": "Auf diesem Gerät noch nicht verwendet."
+  },
+  "settingsModelError": {
+    "message": "Das lokale Sprachmodell konnte nicht geladen werden. Die Sortierung arbeitet weiter mit Domainregeln und Wortstatistik; Unklares kommt in den Eingang."
+  },
+  "settingsSaved": {
+    "message": "Gespeichert."
+  },
+  "settingsSaveError": {
+    "message": "Speichern fehlgeschlagen: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsNeedsRebuild": {
+    "message": "Bitte zuerst den Umbau-Assistenten ausführen: Er legt die gemeinsamen Einstellungen an."
+  },
+  "suggestNoModel": {
+    "message": "Modell nicht verfügbar – npm run fetch-model ausführen; die Vorschläge stammen nur aus Regeln."
+  },
+  "suggestMostlyInbox": {
+    "message": "$count$ von $total$ Lesezeichen kämen in den Eingang. Kategorien und Beschreibungen prüfen oder die Lesezeichen selbst zuordnen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "summaryInbox": {
+    "message": "$count$ Lesezeichen → Eingang",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "applyConfirmInbox": {
+    "message": "Ja, $count$ von $total$ Lesezeichen in den Eingang verschieben.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "deleteMore": {
+    "message": "und $count$ weitere",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "layoutGroup": {
+    "message": "Darstellung"
+  },
+  "layoutDetails": {
+    "message": "Details"
+  },
+  "layoutList": {
+    "message": "Liste"
+  },
+  "layoutIcons": {
+    "message": "Symbole"
+  },
+  "layoutCards": {
+    "message": "Karten"
+  },
+  "viewFavorites": {
+    "message": "Favoriten"
+  },
+  "favAdd": {
+    "message": "Als Favorit markieren (F)"
+  },
+  "favRemove": {
+    "message": "Favorit entfernen (F)"
+  },
+  "favEmpty": {
+    "message": "Markiere Lesezeichen mit ☆, um sie hier zu sehen."
+  },
+  "colFavorite": {
+    "message": "Favorit"
+  },
+  "actionFavAdd": {
+    "message": "Als Favorit"
+  },
+  "actionFavRemove": {
+    "message": "Favorit entfernen"
+  },
+  "settingsStartView": {
+    "message": "Startansicht"
+  },
+  "settingsStartViewHint": {
+    "message": "Was ein neuer Tab zuerst zeigt. Gilt nur für diesen Rechner."
+  },
+  "startViewFavorites": {
+    "message": "Favoriten"
+  },
+  "startViewFrequent": {
+    "message": "Häufig"
+  },
+  "startViewRecent": {
+    "message": "Zuletzt"
+  },
+  "startViewAll": {
+    "message": "Alle"
+  },
+  "startViewLast": {
+    "message": "Zuletzt benutzte Ansicht"
+  },
+  "favLoadError": {
+    "message": "Favoriten konnten nicht geladen werden. Bitte Seite neu laden."
+  }
+}

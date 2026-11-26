@@ -1,0 +1,679 @@
+{
+  "appName": {
+    "message": "Bookmark5"
+  },
+  "appDescription": {
+    "message": "Your bookmarks as a file manager on the New Tab page."
+  },
+  "searchPlaceholder": {
+    "message": "Search bookmarks"
+  },
+  "viewFrequent": {
+    "message": "Frequent"
+  },
+  "viewRecent": {
+    "message": "Recent"
+  },
+  "viewAll": {
+    "message": "All"
+  },
+  "viewInbox": {
+    "message": "Inbox"
+  },
+  "categories": {
+    "message": "Categories"
+  },
+  "colTitle": {
+    "message": "Title"
+  },
+  "colDomain": {
+    "message": "Domain"
+  },
+  "colCategory": {
+    "message": "Category"
+  },
+  "colAdded": {
+    "message": "Added"
+  },
+  "colClicks": {
+    "message": "Clicks"
+  },
+  "colLastVisit": {
+    "message": "Last opened"
+  },
+  "colPath": {
+    "message": "Path"
+  },
+  "actionOpen": {
+    "message": "Open"
+  },
+  "actionNewTab": {
+    "message": "New tab"
+  },
+  "actionMoveTo": {
+    "message": "Move to…"
+  },
+  "actionMove": {
+    "message": "Move"
+  },
+  "actionDelete": {
+    "message": "Delete"
+  },
+  "actionCancel": {
+    "message": "Cancel"
+  },
+  "countBookmarks": {
+    "message": "$count$ bookmarks",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "countSelected": {
+    "message": "$count$ selected",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteTitle": {
+    "message": "Delete bookmarks?"
+  },
+  "deleteBody": {
+    "message": "$count$ bookmarks will be deleted. This cannot be undone.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTitle": {
+    "message": "Move $count$ bookmarks",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveTarget": {
+    "message": "Target folder"
+  },
+  "emptyList": {
+    "message": "No bookmarks here."
+  },
+  "emptySearch": {
+    "message": "No bookmarks match your search."
+  },
+  "noSelection": {
+    "message": "Select a bookmark to see its details."
+  },
+  "detailAdded": {
+    "message": "Added"
+  },
+  "detailClicks": {
+    "message": "Opened"
+  },
+  "detailClicksValue": {
+    "message": "$count$×",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailLastVisit": {
+    "message": "Last opened"
+  },
+  "never": {
+    "message": "never"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "loadError": {
+    "message": "Could not load bookmarks."
+  },
+  "resizeHandle": {
+    "message": "Drag to resize"
+  },
+  "clearSearch": {
+    "message": "Clear search"
+  },
+  "actionChangeCategory": {
+    "message": "Change category…"
+  },
+  "wizardOpen": {
+    "message": "Rebuild assistant"
+  },
+  "wizardClose": {
+    "message": "Close"
+  },
+  "wizardBack": {
+    "message": "Back"
+  },
+  "wizardNext": {
+    "message": "Next"
+  },
+  "wizardStepBackup": {
+    "message": "Backup"
+  },
+  "wizardStepMapping": {
+    "message": "Assignment"
+  },
+  "wizardStepDuplicates": {
+    "message": "Duplicates"
+  },
+  "wizardStepApply": {
+    "message": "Apply"
+  },
+  "wizardStepRestore": {
+    "message": "Restore"
+  },
+  "backupIntro": {
+    "message": "Before anything changes, download a complete backup of your bookmarks: an HTML file for Brave's own import and a JSON file."
+  },
+  "backupButton": {
+    "message": "Download backup"
+  },
+  "backupBusy": {
+    "message": "Downloading…"
+  },
+  "backupDone": {
+    "message": "Backup saved to your downloads folder and inside Bookmark5."
+  },
+  "backupError": {
+    "message": "Backup failed: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "importIntro": {
+    "message": "Import an assignment file (seed-assignment.json) that maps every URL to a category."
+  },
+  "importButton": {
+    "message": "Choose assignment file…"
+  },
+  "importLoaded": {
+    "message": "$count$ assignments in $cats$ categories loaded.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "cats": {
+        "content": "$2"
+      }
+    }
+  },
+  "importErr_json": {
+    "message": "The file is not valid JSON."
+  },
+  "importErr_version": {
+    "message": "Not an assignment file: \"version\" must be 1."
+  },
+  "importErr_categories": {
+    "message": "Not an assignment file: \"categories\" is missing or malformed."
+  },
+  "importErr_items": {
+    "message": "Not an assignment file: \"items\" is missing or malformed."
+  },
+  "importErr_keepInBar": {
+    "message": "Not an assignment file: \"keepInBar\" must be a list of URLs."
+  },
+  "importErrEntry": {
+    "message": "Bad entry: $entry$",
+    "placeholders": {
+      "entry": {
+        "content": "$1"
+      }
+    }
+  },
+  "mappingThreshold": {
+    "message": "Show confidence up to $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "mappingFilter": {
+    "message": "Filter rows"
+  },
+  "mappingRows": {
+    "message": "$shown$ of $total$ bookmarks",
+    "placeholders": {
+      "shown": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "mappingSelectAll": {
+    "message": "Select all shown"
+  },
+  "mappingBulkApply": {
+    "message": "Set for selected"
+  },
+  "colOldPath": {
+    "message": "Old folder"
+  },
+  "colNewCategory": {
+    "message": "New category"
+  },
+  "colConfidence": {
+    "message": "Confidence"
+  },
+  "targetBar": {
+    "message": "Bookmarks bar (stays)"
+  },
+  "catAdd": {
+    "message": "Add"
+  },
+  "catNewPlaceholder": {
+    "message": "New category"
+  },
+  "catNewChildPlaceholder": {
+    "message": "New subcategory"
+  },
+  "catDelete": {
+    "message": "Delete category (its bookmarks go to the parent or the inbox)"
+  },
+  "catInvalid": {
+    "message": "Names must be unique and must not contain “/”."
+  },
+  "dupesIntro": {
+    "message": "These bookmarks share the same URL. Checked copies are deleted when applying; the copy in the target category stays and the oldest added date is remembered."
+  },
+  "dupesNone": {
+    "message": "No duplicates found."
+  },
+  "dupesKeep": {
+    "message": "stays"
+  },
+  "dupesCount": {
+    "message": "$count$ copies will be deleted.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryIntro": {
+    "message": "These changes will be made to your bookmarks. Moved bookmarks keep their dates and stay in sync."
+  },
+  "summaryFolders": {
+    "message": "Folders to create: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMoves": {
+    "message": "Bookmarks to move: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryRemovals": {
+    "message": "Duplicates to delete: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryFolderRemovals": {
+    "message": "Empty folders to remove: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryLoading": {
+    "message": "Calculating…"
+  },
+  "applyButton": {
+    "message": "Apply changes"
+  },
+  "applyRunning": {
+    "message": "Applying… $done$ of $total$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "applyLocked": {
+    "message": "Another device ($device$) has been rebuilding since $time$. Try again later; the lock expires after 30 minutes.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "applyError": {
+    "message": "The rebuild stopped: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "applyDone": {
+    "message": "Done: $applied$ changes applied, $skipped$ skipped.",
+    "placeholders": {
+      "applied": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "applySkipped": {
+    "message": "Skipped"
+  },
+  "gotoRestore": {
+    "message": "Restore backup…"
+  },
+  "opCreateFolder": {
+    "message": "Create folder “$name$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "opMove": {
+    "message": "Move “$name$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "opRemove": {
+    "message": "Delete duplicate “$name$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "opRemoveFolder": {
+    "message": "Remove folder “$name$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "skip_missing": {
+    "message": "no longer exists"
+  },
+  "skip_atTarget": {
+    "message": "already in place"
+  },
+  "skip_noTarget": {
+    "message": "target folder missing"
+  },
+  "skip_exists": {
+    "message": "folder already existed and was reused"
+  },
+  "skip_notEmpty": {
+    "message": "folder is not empty"
+  },
+  "skip_lastCopy": {
+    "message": "last copy of this URL, kept"
+  },
+  "skip_notBookmark": {
+    "message": "not a bookmark"
+  },
+  "skip_notFolder": {
+    "message": "not a folder"
+  },
+  "skip_root": {
+    "message": "root folder"
+  },
+  "restoreIntro": {
+    "message": "Main way: in Brave open Settings → Import bookmarks and settings, choose “Bookmarks HTML File” and select the file bookmark5-backup-<date>.html. This keeps the original added dates."
+  },
+  "restoreAlt": {
+    "message": "Alternatively, Bookmark5 can copy a JSON backup into a new folder “Bookmark5-Wiederherstellung <date>” under Other bookmarks. Nothing is deleted, but the copies get today's date as added date (Bookmark5 keeps showing the original dates)."
+  },
+  "restoreChoose": {
+    "message": "Choose JSON backup…"
+  },
+  "restoreButton": {
+    "message": "Restore into new folder"
+  },
+  "restoreBusy": {
+    "message": "Restoring…"
+  },
+  "restoreDone": {
+    "message": "$count$ items restored.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "restoreError": {
+    "message": "Restore failed: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "dupesNotReviewed": {
+    "message": "Duplicates were not reviewed in step 3 for the current assignment, so none will be deleted."
+  },
+  "suggestButton": {
+    "message": "Suggest automatically"
+  },
+  "suggestIntro": {
+    "message": "Or let Bookmark5 suggest an assignment from your current bookmarks (stays on this device; unclear ones go to Inbox)."
+  },
+  "suggestRunning": {
+    "message": "Analysing bookmarks: $done$ of $total$…",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "suggestError": {
+    "message": "Automatic suggestion failed: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "suggestMoveTo": {
+    "message": "Move to $category$",
+    "placeholders": {
+      "category": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "settingsDeviceLabel": {
+    "message": "Device name"
+  },
+  "settingsDeviceLabelPlaceholder": {
+    "message": "e.g. Desktop office"
+  },
+  "settingsDeviceLabelHint": {
+    "message": "Shown on your other devices while this one runs the rebuild assistant."
+  },
+  "settingsThreshold": {
+    "message": "Auto-sort threshold: $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsThresholdHint": {
+    "message": "New bookmarks with at least this confidence are filed automatically; all others go to Inbox with three suggestions. Shared by all your devices."
+  },
+  "settingsDescriptions": {
+    "message": "Category descriptions"
+  },
+  "settingsNoCategories": {
+    "message": "No categories yet. Run the rebuild assistant first."
+  },
+  "settingsSaveDescriptions": {
+    "message": "Save descriptions"
+  },
+  "settingsModel": {
+    "message": "Language model"
+  },
+  "settingsModelReady": {
+    "message": "Loaded and working on this device."
+  },
+  "settingsModelUnknown": {
+    "message": "Not used on this device yet."
+  },
+  "settingsModelError": {
+    "message": "The local language model could not be loaded. Sorting still works with domain rules and word statistics; unclear bookmarks go to Inbox."
+  },
+  "settingsSaved": {
+    "message": "Saved."
+  },
+  "settingsSaveError": {
+    "message": "Saving failed: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "settingsNeedsRebuild": {
+    "message": "Run the rebuild assistant first: it creates the shared settings."
+  },
+  "suggestNoModel": {
+    "message": "Model not available — run npm run fetch-model; suggestions are rules-only."
+  },
+  "suggestMostlyInbox": {
+    "message": "$count$ of $total$ bookmarks would go to the Inbox. Check the categories and their descriptions, or assign the bookmarks yourself.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "summaryInbox": {
+    "message": "$count$ bookmarks → Inbox (Eingang)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "applyConfirmInbox": {
+    "message": "Yes, move $count$ of $total$ bookmarks into the Inbox.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "deleteMore": {
+    "message": "and $count$ more",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "layoutGroup": {
+    "message": "Layout"
+  },
+  "layoutDetails": {
+    "message": "Details"
+  },
+  "layoutList": {
+    "message": "List"
+  },
+  "layoutIcons": {
+    "message": "Icons"
+  },
+  "layoutCards": {
+    "message": "Cards"
+  },
+  "viewFavorites": {
+    "message": "Favorites"
+  },
+  "favAdd": {
+    "message": "Add to favorites (F)"
+  },
+  "favRemove": {
+    "message": "Remove from favorites (F)"
+  },
+  "favEmpty": {
+    "message": "Mark bookmarks with ☆ to see them here."
+  },
+  "colFavorite": {
+    "message": "Favorite"
+  },
+  "actionFavAdd": {
+    "message": "Add to favorites"
+  },
+  "actionFavRemove": {
+    "message": "Remove favorite"
+  },
+  "settingsStartView": {
+    "message": "Start view"
+  },
+  "settingsStartViewHint": {
+    "message": "What a new tab shows first. Applies to this device only."
+  },
+  "startViewFavorites": {
+    "message": "Favorites"
+  },
+  "startViewFrequent": {
+    "message": "Frequent"
+  },
+  "startViewRecent": {
+    "message": "Recent"
+  },
+  "startViewAll": {
+    "message": "All"
+  },
+  "startViewLast": {
+    "message": "Last used view"
+  },
+  "favLoadError": {
+    "message": "Favorites could not be loaded. Please reload the page."
+  }
+}

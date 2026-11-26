@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+public/models/
+bookmarks_*.html
+WORKLOG*
+HANDOVER*
+.remember/
+.superpowers/
+public/ort/
+docs/superpowers/
+*.bundle
